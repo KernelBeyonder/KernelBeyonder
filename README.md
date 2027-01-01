@@ -1,0 +1,13 @@
+# KernelBeyonder
+
+## Sobre mim
+
+- Fui aluno de Ciência da Computação na UFC (Universidade Federal do Ceará).
+- Gosto de sistemas operacionais e algoritmos.
+- Uso principalmente C/C++ e Java.
+- Já estudei programação web.
+
+## Livros que já li
+
+- *Sistemas Operacionais Modernos* — Andrew S. Tanenbaum
+- *Redes de Computadores e a Internet: Uma Abordagem Top-Down* — James F. Kurose e Keith W. Ross
