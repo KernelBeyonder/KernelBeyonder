@@ -4,7 +4,7 @@
 
 ## Sobre mim
 
-- Fui aluno de Ciência da Computação na UFC (Universidade Federal do Ceará).
+- Estudei Ciência da Computação na UFC (Universidade Federal do Ceará), mas saí do curso.
 - Gosto de sistemas operacionais e algoritmos.
 - Uso principalmente C/C++ e Java.
 - Já estudei programação web.
