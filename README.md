@@ -22,3 +22,4 @@
 - *Linux Bible* — Christopher Negus
 - *The Linux Programming Interface* — Michael Kerrisk
 - *Understanding the Linux Kernel* — Daniel P. Bovet e Marco Cesati
+- *Linux Kernel Development* — Robert Love
