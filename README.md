@@ -1,5 +1,7 @@
 # KernelBeyonder
 
+`Sistemas Operacionais` · `Algoritmos` · `C/C++` · `Java` · `Programação Web`
+
 ## Sobre mim
 
 - Fui aluno de Ciência da Computação na UFC (Universidade Federal do Ceará).
