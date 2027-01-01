@@ -24,3 +24,4 @@
 - *Understanding the Linux Kernel* — Daniel P. Bovet e Marco Cesati
 - *Linux Kernel Development* — Robert Love
 - *Arquitetura e Organização de Computadores* — William Stallings
+- *Algoritmos em Linguagem C* — Paulo Feofiloff
