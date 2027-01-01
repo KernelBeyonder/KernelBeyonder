@@ -11,3 +11,4 @@
 
 - *Sistemas Operacionais Modernos* — Andrew S. Tanenbaum
 - *Redes de Computadores e a Internet: Uma Abordagem Top-Down* — James F. Kurose e Keith W. Ross
+- *C Completo e Total* — Herbert Schildt
