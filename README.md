@@ -16,3 +16,9 @@
 - *C Completo e Total* — Herbert Schildt
 - *Java: Como Programar* (8ª edição) — Paul Deitel e Harvey Deitel
 - *Sistemas Operacionais: Conceitos e Mecanismos* — Carlos A. Maziero
+
+## Livros que costumo usar como fonte de pesquisa
+
+- *Linux Bible* — Christopher Negus
+- *The Linux Programming Interface* — Michael Kerrisk
+- *Understanding the Linux Kernel* — Daniel P. Bovet e Marco Cesati
